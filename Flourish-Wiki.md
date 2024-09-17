@@ -12,4 +12,4 @@ Business logic relating to authenticated users is encapsulated in the members ta
 
 ## Payments
 
-All domain concepts relating to payments (fees etc) at the moment is done via PayPal.
+All domain concepts relating to payments (fees etc) at the moment is done via PayPal. Therefore Contributions only represent those transfers made into the app's PayPal account.
